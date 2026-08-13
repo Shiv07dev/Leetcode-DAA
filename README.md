@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0134-gas-station) |
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Two Pointers
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0316-remove-duplicate-letters) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Stack
 |  |
 | ------- |
@@ -106,4 +108,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
+## Segment Tree
+|  |
+| ------- |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
+## Ordered Set
+|  |
+| ------- |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 <!---LeetCode Topics End-->
