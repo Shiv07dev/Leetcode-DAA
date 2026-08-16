@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0307-range-sum-query-mutable](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
+| [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Two Pointers
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0307-range-sum-query-mutable](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
+| [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 ## Tree
 |  |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 ## Segment Tree
 |  |
 | ------- |
