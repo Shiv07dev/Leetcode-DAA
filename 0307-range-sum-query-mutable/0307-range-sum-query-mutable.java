@@ -1,22 +1,22 @@
 class NumArray {
 
-    private final int[] tree;
-    private final int[] nums;
+    private int[] tree;
+    private int[] nums;
 
     public NumArray(int[] nums) {
         int n = nums.length;
 
-        this.nums = nums.clone();
+        this.nums = nums;
         this.tree = new int[n + 1];
 
-        // O(n) Fenwick tree construction
+        // O(n) Fenwick Tree construction
         for (int i = 1; i <= n; i++) {
             tree[i] += nums[i - 1];
 
-            int parent = i + (i & -i);
+            int j = i + (i & -i);
 
-            if (parent <= n) {
-                tree[parent] += tree[i];
+            if (j <= n) {
+                tree[j] += tree[i];
             }
         }
     }
@@ -27,26 +27,23 @@ class NumArray {
 
         nums[index] = val;
 
-        int i = index + 1;
-
-        while (i < tree.length) {
+        for (int i = index + 1; i < tree.length; i += i & -i) {
             tree[i] += delta;
-            i += i & -i;
         }
     }
 
     public int sumRange(int left, int right) {
 
-        return prefixSum(right + 1) - prefixSum(left);
-    }
-
-    private int prefixSum(int i) {
-
         int sum = 0;
 
-        while (i > 0) {
+        // Prefix sum up to right
+        for (int i = right + 1; i > 0; i -= i & -i) {
             sum += tree[i];
-            i -= i & -i;
+        }
+
+        // Subtract prefix before left
+        for (int i = left; i > 0; i -= i & -i) {
+            sum -= tree[i];
         }
 
         return sum;
