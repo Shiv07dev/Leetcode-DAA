@@ -9,46 +9,70 @@ class Solution {
 
         while (left <= right) {
 
-            int pivotIndex = partition(nums, left, right);
+            // Median-of-three pivot
+            int mid = left + ((right - left) >>> 1);
 
-            if (pivotIndex == target) {
-                return nums[pivotIndex];
+            int a = nums[left];
+            int b = nums[mid];
+            int c = nums[right];
+
+            int pivot;
+
+            if ((a <= b && b <= c) || (c <= b && b <= a)) {
+                pivot = b;
+            } else if ((b <= a && a <= c) || (c <= a && a <= b)) {
+                pivot = a;
+            } else {
+                pivot = c;
             }
 
-            if (pivotIndex < target) {
-                left = pivotIndex + 1;
-            } else {
-                right = pivotIndex - 1;
+            /*
+             * 3-way partition:
+             *
+             * [left ... less-1]     < pivot
+             * [less ... greater]   == pivot
+             * [greater+1 ... right] > pivot
+             */
+            int less = left;
+            int current = left;
+            int greater = right;
+
+            while (current <= greater) {
+
+                if (nums[current] < pivot) {
+
+                    swap(nums, less, current);
+                    less++;
+                    current++;
+
+                } else if (nums[current] > pivot) {
+
+                    swap(nums, current, greater);
+                    greater--;
+
+                } else {
+
+                    current++;
+                }
+            }
+
+            // Target is inside the equal section
+            if (target >= less && target <= greater) {
+                return nums[target];
+            }
+
+            // Search left part
+            if (target < less) {
+                right = less - 1;
+            }
+
+            // Search right part
+            else {
+                left = greater + 1;
             }
         }
 
         return -1;
-    }
-
-    private int partition(int[] nums, int left, int right) {
-
-        // Middle element as pivot
-        int mid = left + (right - left) / 2;
-
-        // Move pivot to the end
-        swap(nums, mid, right);
-
-        int pivot = nums[right];
-        int index = left;
-
-        // Elements smaller than pivot go to the left
-        for (int i = left; i < right; i++) {
-
-            if (nums[i] < pivot) {
-                swap(nums, i, index);
-                index++;
-            }
-        }
-
-        // Put pivot in its correct position
-        swap(nums, index, right);
-
-        return index;
     }
 
     private void swap(int[] nums, int i, int j) {
