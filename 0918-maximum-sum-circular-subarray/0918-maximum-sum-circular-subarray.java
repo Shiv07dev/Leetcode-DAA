@@ -1,34 +1,31 @@
 class Solution {
-
     public int maxSubarraySumCircular(int[] nums) {
 
         int total = 0;
 
-        int currentMax = 0;
+        int maxEnding = 0;
         int maxSum = nums[0];
 
-        int currentMin = 0;
+        int minEnding = 0;
         int minSum = nums[0];
 
         for (int num : nums) {
 
-            // Maximum subarray - Kadane
-            currentMax = Math.max(num, currentMax + num);
-            maxSum = Math.max(maxSum, currentMax);
-
-            // Minimum subarray - Kadane
-            currentMin = Math.min(num, currentMin + num);
-            minSum = Math.min(minSum, currentMin);
-
             total += num;
+
+            maxEnding = Math.max(num, maxEnding + num);
+            maxSum = Math.max(maxSum, maxEnding);
+
+            minEnding = Math.min(num, minEnding + num);
+            minSum = Math.min(minSum, minEnding);
         }
 
-        // If all numbers are negative
+        // All elements are negative
         if (maxSum < 0) {
             return maxSum;
         }
 
-        // Maximum circular subarray
+        // Normal maximum vs circular maximum
         return Math.max(maxSum, total - minSum);
     }
 }
