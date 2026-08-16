@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [3537-fill-a-special-grid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3537-fill-a-special-grid) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Counting
@@ -217,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
 ## Quickselect
 |  |
@@ -224,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Design
@@ -275,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0372-super-pow](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0372-super-pow) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 ## Euler's Totient Function
 |  |
 | ------- |
@@ -287,4 +293,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
