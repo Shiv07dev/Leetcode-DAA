@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0134-gas-station) |
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0191-number-of-1-bits) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 ## Tree
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0148-sort-list](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -142,4 +145,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0148-sort-list) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
