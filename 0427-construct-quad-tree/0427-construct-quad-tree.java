@@ -4,53 +4,24 @@ class Solution {
         return build(grid, 0, 0, grid.length);
     }
 
-    private Node build(int[][] grid, int row, int col, int size) {
+    private Node build(int[][] g, int r, int c, int n) {
 
-        // Base case: one cell
-        if (size == 1) {
-            return new Node(
-                grid[row][col] == 1,
-                true
-            );
+        if (n == 1) {
+            return new Node(g[r][c] == 1, true);
         }
 
-        int half = size / 2;
+        int h = n >> 1;
 
-        // Divide into 4 quadrants
-        Node topLeft = build(grid, row, col, half);
+        Node a = build(g, r, c, h);
+        Node b = build(g, r, c + h, h);
+        Node d = build(g, r + h, c, h);
+        Node e = build(g, r + h, c + h, h);
 
-        Node topRight = build(grid, row, col + half, half);
-
-        Node bottomLeft = build(grid, row + half, col, half);
-
-        Node bottomRight = build(
-            grid,
-            row + half,
-            col + half,
-            half
-        );
-
-        // If all four children are leaves
-        // and have the same value, merge them.
-        if (topLeft.isLeaf &&
-            topRight.isLeaf &&
-            bottomLeft.isLeaf &&
-            bottomRight.isLeaf &&
-            topLeft.val == topRight.val &&
-            topLeft.val == bottomLeft.val &&
-            topLeft.val == bottomRight.val) {
-
-            return new Node(topLeft.val, true);
+        if (a.isLeaf && b.isLeaf && d.isLeaf && e.isLeaf &&
+            a.val == b.val && a.val == d.val && a.val == e.val) {
+            return a;
         }
 
-        // Otherwise create an internal node
-        return new Node(
-            true,
-            false,
-            topLeft,
-            topRight,
-            bottomLeft,
-            bottomRight
-        );
+        return new Node(true, false, a, b, d, e);
     }
 }
