@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3537-fill-a-special-grid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3537-fill-a-special-grid) |
+| [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 ## Sliding Window
 |  |
 | ------- |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [3537-fill-a-special-grid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3537-fill-a-special-grid) |
+| [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 ## Tree
 |  |
 | ------- |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0307-range-sum-query-mutable) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 ## Ordered Set
 |  |
 | ------- |
@@ -212,4 +216,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 <!---LeetCode Topics End-->
