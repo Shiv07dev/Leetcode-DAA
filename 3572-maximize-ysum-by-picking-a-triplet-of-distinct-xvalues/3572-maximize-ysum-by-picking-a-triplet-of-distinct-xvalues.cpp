@@ -1,33 +1,28 @@
 class Solution {
 public:
     int maxSumDistinctTriplet(vector<int>& x, vector<int>& y) {
-        int n = x.size();
+        unordered_map<int, int> mp;
 
-        vector<pair<int, int>> a(n);
+        for (int i = 0; i < x.size(); ++i)
+            mp[x[i]] = max(mp[x[i]], y[i]);
 
-        for (int i = 0; i < n; ++i)
-            a[i] = {y[i], x[i]};
+        int a = -1, b = -1, c = -1;
 
-        sort(a.rbegin(), a.rend());
-
-        int ans = 0;
-        int cnt = 0;
-        int x1 = -1, x2 = -1, x3 = -1;
-
-        for (auto& [val, key] : a) {
-            if (key == x1 || key == x2 || key == x3)
-                continue;
-
-            ans += val;
-
-            if (cnt == 0) x1 = key;
-            else if (cnt == 1) x2 = key;
-            else x3 = key;
-
-            if (++cnt == 3)
-                return ans;
+        for (auto& [key, val] : mp) {
+            if (val > a) {
+                c = b;
+                b = a;
+                a = val;
+            }
+            else if (val > b) {
+                c = b;
+                b = val;
+            }
+            else if (val > c) {
+                c = val;
+            }
         }
 
-        return -1;
+        return c == -1 ? -1 : a + b + c;
     }
 };
