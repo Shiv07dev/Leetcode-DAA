@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3537-fill-a-special-grid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3537-fill-a-special-grid) |
+| [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0621-task-scheduler](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
+| [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 ## String
 |  |
 | ------- |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Sliding Window
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
+| [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 ## Counting
 |  |
@@ -261,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
+| [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 ## Quickselect
 |  |
 | ------- |
