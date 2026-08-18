@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0307-range-sum-query-mutable](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0324-wiggle-sort-ii) |
+| [0334-increasing-triplet-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 | [0654-maximum-binary-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0654-maximum-binary-tree) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0134-gas-station) |
 | [0316-remove-duplicate-letters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0316-remove-duplicate-letters) |
 | [0324-wiggle-sort-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0324-wiggle-sort-ii) |
+| [0334-increasing-triplet-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0334-increasing-triplet-subsequence) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
 ## String
 |  |
@@ -315,4 +317,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
