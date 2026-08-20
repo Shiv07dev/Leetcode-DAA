@@ -1,33 +1,22 @@
 class Solution {
 public:
     string removeKdigits(string num, int k) {
-        string st;
+        string s;
+        s.reserve(num.size());
 
-        for (char digit : num) {
-
-            // Remove previous bigger digits
-            while (k > 0 && !st.empty() && st.back() > digit) {
-                st.pop_back();
-                k--;
+        for (char c : num) {
+            while (k && !s.empty() && s.back() > c) {
+                s.pop_back();
+                --k;
             }
-
-            st.push_back(digit);
+            s.push_back(c);
         }
 
-        // If k is still remaining, remove from the end
-        while (k > 0) {
-            st.pop_back();
-            k--;
-        }
+        while (k--) s.pop_back();
 
-        // Remove leading zeros
         int i = 0;
-        while (i < st.size() && st[i] == '0') {
-            i++;
-        }
+        while (i < s.size() && s[i] == '0') ++i;
 
-        string ans = st.substr(i);
-
-        return ans.empty() ? "0" : ans;
+        return i == s.size() ? "0" : s.substr(i);
     }
 };
