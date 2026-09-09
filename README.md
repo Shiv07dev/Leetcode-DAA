@@ -347,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
+| [3871-count-commas-in-range-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3871-count-commas-in-range-ii) |
 ## Euler's Totient Function
 |  |
 | ------- |
