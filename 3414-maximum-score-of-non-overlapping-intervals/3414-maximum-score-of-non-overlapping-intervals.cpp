@@ -1,60 +1,37 @@
 class Solution {
 public:
-    struct State {
-        long long score;
-        vector<int> ids;
+    struct Node {
+        long long score = 0;
+        array<int, 4> ids{};
+        int cnt = 0;
     };
 
-    vector<array<long long, 4>> a;
-    vector<vector<State>> memo;
-    vector<long long> starts;
+    // Returns true if a is lexicographically smaller than b
+    bool lexSmaller(const Node& a, const Node& b) {
+        int m = min(a.cnt, b.cnt);
 
-    bool better(const State& x, const State& y) {
-        if (x.score != y.score)
-            return x.score > y.score;
-        return x.ids < y.ids;
+        for (int i = 0; i < m; ++i) {
+            if (a.ids[i] != b.ids[i])
+                return a.ids[i] < b.ids[i];
+        }
+
+        return a.cnt < b.cnt;
     }
 
-    State solve(int i, int k) {
-        if (i >= a.size() || k == 0)
-            return {0, {}};
+    bool better(const Node& a, const Node& b) {
+        if (a.score != b.score)
+            return a.score > b.score;
 
-        if (memo[i][k].score != -1)
-            return memo[i][k];
-
-        // Option 1: Skip current interval
-        State skip = solve(i + 1, k);
-
-        // Option 2: Take current interval
-        long long right = a[i][1];
-        long long weight = a[i][2];
-        int originalIndex = (int)a[i][3];
-
-        // First interval whose start > current right
-        int next = upper_bound(starts.begin(), starts.end(), right)
-                   - starts.begin();
-
-        State nxt = solve(next, k - 1);
-
-        State take;
-        take.score = weight + nxt.score;
-        take.ids = nxt.ids;
-        take.ids.push_back(originalIndex);
-
-        sort(take.ids.begin(), take.ids.end());
-
-        if (better(take, skip))
-            return memo[i][k] = take;
-
-        return memo[i][k] = skip;
+        return lexSmaller(a, b);
     }
 
     vector<int> maximumWeight(vector<vector<int>>& intervals) {
         int n = intervals.size();
 
-        a.resize(n);
+        // {start, end, weight, original index}
+        vector<array<int, 4>> a(n);
 
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n; ++i) {
             a[i] = {
                 intervals[i][0],
                 intervals[i][1],
@@ -63,16 +40,71 @@ public:
             };
         }
 
-        // Sort by starting point
+        // Sort by start
         sort(a.begin(), a.end());
 
-        starts.resize(n);
+        // Starts for binary search
+        vector<int> starts(n);
 
-        for (int i = 0; i < n; i++)
+        for (int i = 0; i < n; ++i)
             starts[i] = a[i][0];
 
-        memo.assign(n, vector<State>(5, {-1, {}}));
+        /*
+            dp[k][i]
 
-        return solve(0, 4).ids;
+            Best answer using intervals [i ... n-1]
+            with at most k intervals.
+        */
+
+        vector<array<Node, 5>> dp(n + 1);
+
+        // dp[n][*] is already {0, empty}
+
+        for (int i = n - 1; i >= 0; --i) {
+
+            // Skip interval i
+            for (int k = 1; k <= 4; ++k)
+                dp[i][k] = dp[i + 1][k];
+
+            // Find first interval with start > current end
+            int next =
+                upper_bound(
+                    starts.begin() + i + 1,
+                    starts.end(),
+                    a[i][1]
+                ) - starts.begin();
+
+            for (int k = 1; k <= 4; ++k) {
+
+                Node take = dp[next][k - 1];
+
+                // Add current interval
+                take.score += a[i][2];
+
+                // Insert original index while keeping sorted order
+                int pos = 0;
+
+                while (pos < take.cnt &&
+                       take.ids[pos] < a[i][3]) {
+                    ++pos;
+                }
+
+                for (int j = take.cnt; j > pos; --j)
+                    take.ids[j] = take.ids[j - 1];
+
+                take.ids[pos] = a[i][3];
+                ++take.cnt;
+
+                if (better(take, dp[i][k]))
+                    dp[i][k] = take;
+            }
+        }
+
+        vector<int> ans;
+
+        for (int i = 0; i < dp[0][4].cnt; ++i)
+            ans.push_back(dp[0][4].ids[i]);
+
+        return ans;
     }
 };
