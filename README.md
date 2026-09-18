@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
 | [2601-prime-subtraction-operation](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2601-prime-subtraction-operation) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 ## String
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2343-query-kth-smallest-trimmed-number) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Stack
 |  |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0654-maximum-binary-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0769-max-chunks-to-make-sorted) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -127,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
+| [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Bit Manipulation
 |  |
