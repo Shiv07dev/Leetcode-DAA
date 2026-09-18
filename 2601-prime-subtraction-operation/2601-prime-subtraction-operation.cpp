@@ -1,38 +1,46 @@
-// 2. Prime Subtraction Operation
-// O(n * sqrt(max(nums))) approximately
+// Prime Subtraction Operation
+// Time: O(n + M log log M)
+// Space: O(M)
+// Optimized using Sieve of Eratosthenes
 
 class Solution {
 public:
-    bool isPrime(int n) {
-        if (n < 2) return false;
+    bool primeSubOperation(vector<int>& nums) {
+        int mx = *max_element(nums.begin(), nums.end());
 
-        for (int i = 2; i * i <= n; i++) {
-            if (n % i == 0)
-                return false;
+        vector<bool> isPrime(mx + 1, true);
+        isPrime[0] = isPrime[1] = false;
+
+        for (int i = 2; i * i <= mx; ++i) {
+            if (isPrime[i]) {
+                for (int j = i * i; j <= mx; j += i)
+                    isPrime[j] = false;
+            }
         }
 
-        return true;
-    }
-
-    bool primeSubOperation(vector<int>& nums) {
         int prev = 0;
 
         for (int x : nums) {
-            int best = x;
+            int limit = x - prev;
 
-            // Find the largest prime < x
-            // such that x - prime > prev.
-            for (int p = x - 1; p >= 2; p--) {
-                if (isPrime(p) && x - p > prev) {
-                    best = x - p;
+            // Need prime p such that:
+            // x - p > prev
+            // p < x - prev
+            int p = 0;
+
+            for (int i = limit - 1; i >= 2; --i) {
+                if (isPrime[i]) {
+                    p = i;
                     break;
                 }
             }
 
-            if (best <= prev)
+            int current = x - p;
+
+            if (current <= prev)
                 return false;
 
-            prev = best;
+            prev = current;
         }
 
         return true;
