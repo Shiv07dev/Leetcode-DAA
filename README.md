@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
 | [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
+| [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
+| [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
 | [2601-prime-subtraction-operation](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2601-prime-subtraction-operation) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
+| [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
