@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
 | [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0654-maximum-binary-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0769-max-chunks-to-make-sorted) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
@@ -453,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Number Theory
 |  |
 | ------- |
