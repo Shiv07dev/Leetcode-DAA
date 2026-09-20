@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0654-maximum-binary-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0654-maximum-binary-tree) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
+| [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0835-image-overlap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0835-image-overlap) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0148-sort-list) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0611-valid-triangle-number) |
+| [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 ## Greedy
 |  |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
+| [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
 | [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0611-valid-triangle-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0611-valid-triangle-number) |
+| [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2601-prime-subtraction-operation](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2601-prime-subtraction-operation) |
@@ -273,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0621-task-scheduler) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0769-max-chunks-to-make-sorted) |
+| [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
