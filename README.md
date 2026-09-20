@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1029-two-city-scheduling) |
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1130-minimum-cost-tree-from-leaf-values) |
+| [1144-decrease-elements-to-make-array-zigzag](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1144-decrease-elements-to-make-array-zigzag) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1029-two-city-scheduling) |
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1130-minimum-cost-tree-from-leaf-values) |
+| [1144-decrease-elements-to-make-array-zigzag](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1144-decrease-elements-to-make-array-zigzag) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2589-minimum-time-to-complete-all-tasks) |
