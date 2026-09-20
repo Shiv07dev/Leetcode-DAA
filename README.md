@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1144-decrease-elements-to-make-array-zigzag](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1144-decrease-elements-to-make-array-zigzag) |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [2560-house-robber-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2560-house-robber-iv) |
 | [2587-rearrange-array-to-maximize-prefix-score](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2587-rearrange-array-to-maximize-prefix-score) |
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2589-minimum-time-to-complete-all-tasks) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
+| [1247-minimum-swaps-to-make-strings-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [2601-prime-subtraction-operation](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2601-prime-subtraction-operation) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2607-make-k-subarray-sums-equal) |
 | [3871-count-commas-in-range-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3871-count-commas-in-range-ii) |
