@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1029-two-city-scheduling) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0763-partition-labels) |
 | [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
+| [0969-pancake-sorting](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0969-pancake-sorting) |
 ## Greedy
 |  |
 | ------- |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0969-pancake-sorting) |
 | [1024-video-stitching](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1029-two-city-scheduling) |
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
@@ -298,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
+| [0969-pancake-sorting](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0973-k-closest-points-to-origin) |
 | [1029-two-city-scheduling](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1029-two-city-scheduling) |
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
