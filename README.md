@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0148-sort-list) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0611-valid-triangle-number) |
+| [0763-partition-labels](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0763-partition-labels) |
 | [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
 | [0881-boats-to-save-people](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0881-boats-to-save-people) |
 ## Greedy
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0670-maximum-swap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0670-maximum-swap) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0763-partition-labels) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0826-most-profit-assigning-work](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0826-most-profit-assigning-work) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0621-task-scheduler](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0763-partition-labels) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
