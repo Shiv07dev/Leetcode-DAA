@@ -435,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0372-super-pow) |
+| [0507-perfect-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0507-perfect-number) |
 | [0670-maximum-swap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0670-maximum-swap) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
 | [0932-beautiful-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0932-beautiful-array) |
