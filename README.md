@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2589-minimum-time-to-complete-all-tasks](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2589-minimum-time-to-complete-all-tasks) |
 | [2601-prime-subtraction-operation](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2601-prime-subtraction-operation) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2607-make-k-subarray-sums-equal) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3537-fill-a-special-grid](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3537-fill-a-special-grid) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2601-prime-subtraction-operation](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2601-prime-subtraction-operation) |
 | [2607-make-k-subarray-sums-equal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2607-make-k-subarray-sums-equal) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2645-minimum-additions-to-make-valid-string) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 ## String
 |  |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Memoization
 |  |
 | ------- |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0954-array-of-doubled-pairs](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0954-array-of-doubled-pairs) |
 | [1054-distant-barcodes](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1054-distant-barcodes) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
+| [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3719-longest-balanced-subarray-i](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/3719-longest-balanced-subarray-i) |
