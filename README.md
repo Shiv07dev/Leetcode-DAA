@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0368-largest-divisible-subset) |
 | [0376-wiggle-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0377-combination-sum-iv) |
+| [0396-rotate-function](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0396-rotate-function) |
 | [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0368-largest-divisible-subset) |
 | [0376-wiggle-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0377-combination-sum-iv) |
+| [0396-rotate-function](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0396-rotate-function) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0435-non-overlapping-intervals) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0264-ugly-number-ii) |
 | [0368-largest-divisible-subset](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0368-largest-divisible-subset) |
 | [0372-super-pow](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0372-super-pow) |
+| [0396-rotate-function](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0396-rotate-function) |
 | [0507-perfect-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0507-perfect-number) |
 | [0670-maximum-swap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0670-maximum-swap) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
