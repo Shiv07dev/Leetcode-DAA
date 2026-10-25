@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
 | [0413-arithmetic-slices](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0413-arithmetic-slices) |
 | [0435-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0435-non-overlapping-intervals) |
+| [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0191-number-of-1-bits) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
+| [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1763-longest-nice-substring](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1763-longest-nice-substring) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0140-word-break-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
+| [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
 ## Hash Table
 |  |
 | ------- |
@@ -518,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0368-largest-divisible-subset) |
 | [0372-super-pow](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0372-super-pow) |
 | [0396-rotate-function](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0396-rotate-function) |
+| [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
 | [0507-perfect-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0507-perfect-number) |
 | [0670-maximum-swap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0670-maximum-swap) |
 | [0781-rabbits-in-forest](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0781-rabbits-in-forest) |
@@ -605,4 +609,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
+## Game Theory
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
+## Bitmask
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
 <!---LeetCode Topics End-->
