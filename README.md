@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0134-gas-station) |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0198-house-robber) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0316-remove-duplicate-letters) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0221-maximal-square) |
@@ -216,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
 ## Hash Table
@@ -223,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -552,4 +557,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
