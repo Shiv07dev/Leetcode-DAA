@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0427-construct-quad-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0494-target-sum](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0494-target-sum) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0621-task-scheduler) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0413-arithmetic-slices](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0413-arithmetic-slices) |
 | [0435-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0435-non-overlapping-intervals) |
 | [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
+| [0494-target-sum](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0494-target-sum) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0678-valid-parenthesis-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0918-maximum-sum-circular-subarray) |
@@ -596,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0140-word-break-ii) |
+| [0494-target-sum](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0494-target-sum) |
 ## Recursion
 |  |
 | ------- |
@@ -617,4 +620,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0464-can-i-win) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
