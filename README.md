@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0091-decode-ways) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0132-palindrome-partitioning-ii) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0240-search-a-2d-matrix-ii) |
@@ -322,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -560,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0022-generate-parentheses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0140-word-break-ii) |
 ## Recursion
