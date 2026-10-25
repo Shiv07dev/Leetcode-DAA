@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0032-longest-valid-parentheses) |
 | [0091-decode-ways](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0132-palindrome-partitioning-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0316-remove-duplicate-letters) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0091-decode-ways) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0221-maximal-square) |
