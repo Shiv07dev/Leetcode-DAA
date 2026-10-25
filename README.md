@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0221-maximal-square) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0264-ugly-number-ii) |
 | [0376-wiggle-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
 | [0435-non-overlapping-intervals](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0435-non-overlapping-intervals) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0140-word-break-ii) |
 | [0169-majority-element](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0169-majority-element) |
+| [0264-ugly-number-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0621-task-scheduler](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0621-task-scheduler) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0912-sort-an-array) |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0096-unique-binary-search-trees) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0264-ugly-number-ii) |
 | [0372-super-pow](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0372-super-pow) |
 | [0507-perfect-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0507-perfect-number) |
 | [0670-maximum-swap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0670-maximum-swap) |
