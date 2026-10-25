@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0062-unique-paths) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0376-wiggle-subsequence](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0397-integer-replacement) |
@@ -440,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0062-unique-paths) |
 | [0372-super-pow](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0372-super-pow) |
 | [0507-perfect-number](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0507-perfect-number) |
 | [0670-maximum-swap](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0670-maximum-swap) |
@@ -501,4 +503,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/1029-two-city-scheduling) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Shiv07dev/Leetcode-DAA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
